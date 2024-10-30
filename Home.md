@@ -1,1 +1,1 @@
-![](htdocs/Images/companyLogo.png)
+![CompanyLogo](Stillwater/htdocs/Images/companyLogo.png)
