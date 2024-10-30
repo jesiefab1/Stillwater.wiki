@@ -1,1 +1,1 @@
-![CompanyLogo](Stillwater/htdocs/Images/companyLogo.png)
+![CompanyLogo](https://github.com/jesiefab1/Stillwater/blob/main/htdocs/Images/companyLogo.png)
