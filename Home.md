@@ -1,0 +1,1 @@
+![](htdocs/Images/companyLogo.png)
